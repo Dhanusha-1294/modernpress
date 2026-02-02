@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Press</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#f9f9f9;
+  color:#333;
+}
+
+/* Header */
+header{
+  background:#111;
+  color:#fff;
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:600;
+  letter-spacing:1px;
+}
+
+nav a{
+  color:#fff;
+  text-decoration:none;
+  margin-left:20px;
+  font-weight:500;
+}
+
+nav a:hover{
+  color:#ff9800;
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(to right,#000,#333);
+  color:#fff;
+  text-align:center;
+  padding:80px 20px;
+}
+
+.hero h1{
+  font-size:36px;
+}
+
+.hero p{
+  margin-top:12px;
+  font-size:16px;
+  color:#ddd;
+}
+
+/* Section */
+section{
+  max-width:1000px;
+  margin:auto;
+  padding:60px 20px;
+}
+
+section h2{
+  text-align:center;
+  margin-bottom:30px;
+  color:#111;
+}
+
+/* Services */
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.service-box{
+  background:#fff;
+  padding:25px;
+  text-align:center;
+  border-radius:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.service-box:hover{
+  transform:translateY(-6px);
+  transition:0.3s;
+}
+
+/* Contact */
+.contact{
+  background:#fff;
+  padding:35px;
+  text-align:center;
+  border-radius:15px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.contact p{
+  margin:12px 0;
+}
+
+/* Footer */
+footer{
+  background:#111;
+  color:#fff;
+  text-align:center;
+  padding:15px;
+}
+
+/* Responsive */
+@media(max-width:600px){
+  nav{
+    display:none;
+  }
+  .hero h1{
+    font-size:26px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+  <div class="logo">MODERN PRESS</div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<div class="hero">
+  <h1>Modern Press</h1>
+  <p>Quality Printing Solutions for Every Need</p>
+</div>
+
+<!-- Services -->
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="service-box">
+      <h3>Offset Printing</h3>
+      <p>High quality offset printing at affordable cost.</p>
+    </div>
+    <div class="service-box">
+      <h3>Digital Printing</h3>
+      <p>Fast and accurate digital print services.</p>
+    </div>
+    <div class="service-box">
+      <h3>Flex & Banner</h3>
+      <p>Eye-catching flex, banners & posters.</p>
+    </div>
+    <div class="service-box">
+      <h3>Visiting Cards</h3>
+      <p>Premium business & visiting card printing.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact Us</h2>
+  <div class="contact">
+    <p><strong>📍 Address:</strong> Tamil Nadu</p>
+    <p><strong>📞 Phone:</strong> +91 9629361627</p>
+    <p><strong>📧 Email:</strong> modernpress@gmail.com</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  © 2026 Modern Press | All Rights Reserved
+</footer>
+
+<script>
+console.log("Modern Press Website Loaded");
+</script>
+
+</body>
+</html>
